@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify- Web Player: Music for everyone</title>
+    <link rel="icon" href="./Assets/download.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="SpotifyStylec.css">
+</head>
+<body>
+    <div class="main">
+        <div class="sidebar">
+            <div class="nav"> 
+                <div class="nav-option" style="opacity: 1;">
+                    <i class="fa-solid fa-house"></i>
+                    <a href="#">Home</a>
+                </div>
+                <div class="nav-option">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <a href="#">Search</a>
+                </div>
+            </div>
+            <div class="library">
+                <div class="options">
+                    <div class="lib-option nav-option">
+                        <img src="./Assets/lib.webp">
+                        <a href="#">Your Library</a>
+                    </div>
+                    <div class="icons">
+                        <i class="fa-solid fa-plus"></i>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </div>
+                </div>
+                <div class="lib-box">   
+                    <div class="box">
+                        <p class="boxp1">Create your first playlist</p>
+                        <p class="boxp2">It's easy we'll help you </p>
+                        <button class="badge">Create playlist</button>
+                    </div>
+                    <div class="box">
+                        <p class="boxp1">Let's find some podcast to follow</p>
+                        <p class="boxp2">We'll keep you updated on new episodes </p>
+                        <button class="badge">Browse podcasts</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="mainContent">
+            <div class="stickynav">
+                <div class="sticky-nav-icons">
+                    <img src="Assets/icons8-back-50.png">
+                    <img src="Assets/icons8-forward-50.png" class="hide">
+                </div>
+                <div class="sticky-nav-options">
+                    <button class="badge hide">Explore Premium</button>
+                    <button class="badge darkbadge">
+                        <i class="fa-regular fa-circle-down" style="margin-right: 5px;"></i> Install App
+                    </button>
+                    <i class="fa-regular fa-user" style="margin-right: 25px;"></i>
+                </div>
+            </div>
+
+            <h2>Recently Played</h2>
+            <div class="card-container">
+                <div class="card">
+                    <img src="Assets/card1.png" class="cardImg" alt="">
+                    <p class="cardTitle">Top 50-Global</p>
+                    <p class="cardInfo">Your daily updates of the most played...</p>
+                </div>
+            </div>
+
+            <h2>Trending now near you</h2>
+            <div class="card-container">
+                <div class="card">
+                    <img src="Assets/card2.png" class="cardImg" alt="">
+                    <p class="cardTitle">Mahiye Jinna Sohna</p>
+                    <p class="cardInfo">Darshan Raval</p>
+                </div>
+                <div class="card">
+                    <img src="Assets/card3.png" class="cardImg" alt="">
+                    <p class="cardTitle">Decode Dil with Ekta</p>
+                    <p class="cardInfo">Spotify studios</p>
+                </div>
+                <div class="card">
+                    <img src="Assets/card8.png" class="cardImg" alt="">
+                    <p class="cardTitle">The Stories of Mahab...</p>
+                    <p class="cardInfo">Sudipta Bhawmik</p>
+                </div>
+                <div class="card">
+                    <img src="Assets/card7.png" class="cardImg" alt="">
+                    <p class="cardTitle">The Horror Show by K...</p>
+                    <p class="cardInfo">TMV Studios</p>
+                </div>
+                <div class="card">
+                    <img src="Assets/card9.png" class="cardImg" alt="">
+                    <p class="cardTitle">Bollywood Butter</p>
+                    <p class="cardInfo">B bole toh biggest blockbuster</p>
+                </div>
+            </div>
+
+            <h2>Featured Charts</h2>
+            <div class="card-container">
+                <div class="card">
+                    <img src="Assets/card5.png" class="cardImg" alt="">
+                    <p class="cardTitle">Top Songs- Global</p>
+                    <p class="cardInfo">Your weekly updates of the most played...</p>
+                </div>
+                <div class="card">
+                    <img src="Assets/card6.png" class="cardImg" alt="">
+                    <p class="cardTitle">Top Songs- India</p>
+                    <p class="cardInfo">Your weekly updates of the most played...</p>
+                </div>
+                <div class="card">
+                    <img src="Assets/card1.png" class="cardImg" alt="">
+                    <p class="cardTitle">Top 50-Global</p>
+                    <p class="cardInfo">Your daily updates of the most played...</p>
+                </div>
+                <div class="card">
+                    <img src="Assets/card10.png" class="cardImg" alt="">
+                    <p class="cardTitle">Top 50-India</p>
+                    <p class="cardInfo">Your daily updates of the most played...</p>
+                </div>
+            </div>
+
+            <div class="footer">
+                <div class="line"></div>
+            </div>
+        </div> <!-- End of .mainContent -->
+    </div> <!-- End of .main -->
+
+    <!-- Moved musicPlayer OUTSIDE of .main -->
+    <div class="musicPlayer">
+        <div class="albums">
+            <div class="albImg">
+                <img src="Assets/card11.png" alt=""></div>
+                <div class="albumInfo">
+               <p class="para">Daylight</p>
+               <p class="para david">David Kushner  </p></div>
+               <div class="albIcon"><i class="fa-regular fa-heart"></i>
+               <i class="fa-solid fa-credit-card"></i></div>
+
+        </div>
+        <div class="player">
+            <div class="playerControls">
+                <i class="fa-solid fa-shuffle"></i>
+                <i class="fa-solid fa-backward"></i>
+               <i class="fa-solid fa-circle-play"  style="font-size: 25px;"></i>
+                <i class="fa-solid fa-forward"></i>
+                <i class="fa-solid fa-repeat"></i>
+            </div>
+            <div class="playbackBar">
+                <span class="currTime">00:00</span>
+                <input type="range" min="0" max="100" class="progressBar">
+                <span class="totTime">3:33</span>
+            </div>
+        </div>
+        <div class="controls">
+            <div class="controlIcon">
+                <i class="fa-solid fa-play"></i>
+               <i class="fa-solid fa-microphone-lines"></i>
+                <i class="fa-solid fa-align-justify"></i>
+                <i class="fa-solid fa-mobile-screen-button"></i>
+                <i class="fa-solid fa-volume-high"></i>
+                <input type="range" min="0" max="100" class="progressBars" >
+            </div>
+        </div>
+    </div>
+</body>
+</html>
